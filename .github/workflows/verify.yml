@@ -1,0 +1,45 @@
+name: Verify advisory materials
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check tracked materials against the SHA-256 manifest
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import subprocess
+          from pathlib import Path
+
+          manifest = "SHA256_MANIFEST.json"
+          data = json.loads(Path(manifest).read_bytes())
+          files = data["files"]
+          tracked = subprocess.check_output(["git", "ls-files", "-z"]).decode().split("\0")
+          materials = {p for p in tracked if p and p != manifest and not p.startswith(".github/")}
+          if not files or len(files) != data["file_count_excluding_manifest"]:
+              raise SystemExit("Invalid manifest file count")
+          if materials != set(files):
+              raise SystemExit(f"Manifest coverage mismatch: {sorted(materials ^ set(files))}")
+          for name, expected in files.items():
+              path = Path(name)
+              if path.is_symlink() or not path.is_file():
+                  raise SystemExit(f"Expected a regular file: {name}")
+              content = path.read_bytes()
+              if len(content) != expected["bytes"] or hashlib.sha256(content).hexdigest() != expected["sha256"]:
+                  raise SystemExit(f"Size or SHA-256 mismatch: {name}")
+              if path.suffix == ".json":
+                  json.loads(content)
+          print(f"Verified {len(files)} advisory materials")
+          PY
