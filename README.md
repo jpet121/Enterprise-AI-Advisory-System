@@ -1,8 +1,35 @@
 # Enterprise AI Advisory System
 
-**Scenario.** A fictional public university asks whether Oracle can charge one employee’s labor costs to its general fund and two grants. I use the AI advisor to trace the proposed answer to Oracle documentation and identify what needs a test in the university’s own system.
+Check Oracle Fusion Cloud HCM and ERP claims against product documentation before committing to a proposal.
 
-**Value.** The proposal team can see which claims the sources support and what it must prove before it makes a commitment. I challenge the evidence and decide which claims belong in the response. [Read the university case](case-study/FINAL_RECOMMENDATION.md)
+**Who it helps**
+
+Public sector proposal teams and Oracle consultants.
+
+## Why it matters
+
+Can a university split one employee’s labor costs across three funds?
+
+The case shows which claims have evidence and which need a test in the university’s system.
+
+## Quick start
+
+Use the fictional university case. No customer data is required.
+
+1. Open the [recommendation](case-study/FINAL_RECOMMENDATION.md).
+2. Compare the proposed split with the evidence and test requirements.
+
+**Expected result**
+
+You can identify what the proposal team still needs to verify.
+
+## Limits
+
+The case is fictional. A human reviewer owns the decision.
+
+## Help
+
+See the evidence section below for the review method.
 
 > **What it does:** I use this Oracle Fusion Cloud HCM and ERP Advisor throughout my workday to research product capabilities, assess configuration options, plan implementations, troubleshoot problems, build demonstrations, evaluate integrations, and answer RFP and cross-module solution questions for state and local government and education (SLED). It covers the full HCM suite and connected ERP/Financials processes, not only Time and Labor or Payroll.
 
