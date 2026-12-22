@@ -27,15 +27,7 @@ You can identify what the proposal team still needs to verify.
 
 The case is fictional. A human reviewer owns the decision.
 
-## Help
-
-See the evidence section below for the review method.
-
-> **What it does:** I use this Oracle Fusion Cloud HCM and ERP Advisor throughout my workday to research product capabilities, assess configuration options, plan implementations, troubleshoot problems, build demonstrations, evaluate integrations, and answer RFP and cross-module solution questions for state and local government and education (SLED). It covers the full HCM suite and connected ERP/Financials processes, not only Time and Labor or Payroll.
-
-**Why I built it:** I needed a practical, repeatable way to work through complex Oracle questions across modules while refusing unsupported feature claims and preserving my authority over recommendations, commitments, and decisions. My real work often involves confidential customer information that cannot be published. The fictional CPUS case provides a safe, inspectable demonstration of the kind of reasoning the Advisor supports. It does not represent the scope or frequency of my actual use.
-
-**Under the hood:** An instruction-driven ChatGPT Project, five original governing sources, Oracle product and release scoping, source-by-source evidence checks, implementation and configuration decision workflows, cross-module dependency analysis, six-category fit/gap classification, and human-led adversarial review. This is not a Python program, a trained model, a deployed Oracle integration, or an autonomous agent.
+## Evidence and review
 
 **Source requirement:** **No Oracle-specific capability, configuration, implementation, integration, licensing, security, or solution recommendation is to be offered without a relevant, real, traceable Oracle source citation.** Cite the Oracle document or Help Center resource that supports the specific claim, check release and country applicability, and separately flag tenant/contract/policy uncertainty. If such evidence cannot be found, **do not issue the recommendation as established Oracle functionality**. Provide a research or validation path instead. For law and labor obligations, use applicable official legal/policy sources as well; Oracle product documentation alone cannot prove compliance.
 
