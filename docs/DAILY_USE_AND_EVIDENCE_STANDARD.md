@@ -33,7 +33,3 @@ The expected answer ties a real Oracle source to the business requirement, suppo
 **Red-team owner: the human user.** The user challenges assumptions and responses, requests stronger evidence, identifies defects and makes final accept/reject decisions. Simulated AI expert roles and prewritten adversarial cases in the CPUS study can be aids for that work. They are not evidence of an independent review, a qualified consultant signing off, or proof that the user's personal challenge procedure was executed during this publication exercise.
 
 The user retains authorization authority for customer recommendations, RFP commitments, architecture changes, payroll, GL, security, production operations and AI actions. ChatGPT cannot grant itself transactional authority.
-
-## Evidence and evaluation boundaries
-
-The [citation ledger](../verification/EVIDENCE_AND_CITATIONS.md) documents limited official references checked during the CPUS exercise. The [behavioral ledger](../verification/ACCEPTANCE_RESULTS.md) records original tests as designed and not run in required fresh contexts. An archived product source is not an independently measured day-to-day citation-compliance rate. Treat the real-use statement as user-reported practice and the test status as separately documented verification.
